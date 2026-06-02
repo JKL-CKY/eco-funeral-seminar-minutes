@@ -1,0 +1,2 @@
+# eco-funeral-seminar-minutes
+生态葬法推广研讨会绿色告别纪要全栈系统——前端展示树葬花葬园区VR，后端处理殡葬改革者讨论，Whisper转写环保诉求与人文关怀，pyannote区分民政部门与生态专家，OpenAI生成宣传倡议与园区设计建议摘要，Markdown邮件发给民政局与公墓
