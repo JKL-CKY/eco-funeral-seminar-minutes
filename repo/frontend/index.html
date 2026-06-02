@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生态葬法推广研讨会 - 绿色告别</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #2c5f2d 0%, #52734d 50%, #97bc62 100%);
+        }
+
+        .leaf-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5c-5 10-15 15-25 15 10 10 15 20 25 35 10-15 15-25 25-35-10 0-20-5-25-15z' fill='%2397bc62' fill-opacity='0.1'/%3E%3C/svg%3E");
+        }
+
+        .vr-card {
+            transition: all 0.3s ease;
+        }
+
+        .vr-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(44, 95, 45, 0.3);
+        }
+
+        .status-badge {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .timeline-line {
+            background: linear-gradient(180deg, #97bc62 0%, #2c5f2d 100%);
+        }
+
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .scroll-animate.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <nav class="gradient-bg text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z"/>
+                    </svg>
+                    <span class="text-xl font-bold">绿色告别 · 生态葬法推广研讨会</span>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#vr-showcase" class="hover:text-green-200 transition">VR园区</a>
+                    <a href="#meeting" class="hover:text-green-200 transition">会议讨论</a>
+                    <a href="#minutes" class="hover:text-green-200 transition">会议纪要</a>
+                    <a href="#contact" class="hover:text-green-200 transition">联系我们</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="gradient-bg leaf-pattern py-20">
+        <div class="container mx-auto px-6 text-center text-white">
+            <h1 class="text-5xl font-bold mb-6">让生命回归自然</h1>
+            <p class="text-xl mb-8 opacity-90">探索树葬、花葬等生态葬法，共建绿色文明殡葬新风尚</p>
+            <div class="flex justify-center space-x-4">
+                <span class="bg-white/20 px-4 py-2 rounded-full text-sm backdrop-blur-sm">
+                    🌳 树葬园区 VR 展示
+                </span>
+                <span class="bg-white/20 px-4 py-2 rounded-full text-sm backdrop-blur-sm">
+                    🌸 花葬园区 VR 展示
+                </span>
+                <span class="bg-white/20 px-4 py-2 rounded-full text-sm backdrop-blur-sm">
+                    📝 AI智能会议纪要
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <section id="vr-showcase" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12 scroll-animate">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">生态园区 VR 展示</h2>
+                <p class="text-gray-600">沉浸式体验树葬与花葬园区的宁静与美好</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="vr-card bg-white rounded-2xl shadow-xl overflow-hidden scroll-animate">
+                    <div class="relative">
+                        <div id="tree-burial-vr" class="w-full h-80 bg-gradient-to-b from-green-400 to-green-700"></div>
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-medium text-green-700">
+                            🌳 树葬园区
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">长青林 · 树葬园区</h3>
+                        <p class="text-gray-600 mb-4">以树为碑，让生命在自然中延续。每一棵树都是生命的象征，承载着对逝者的永恒思念。</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex space-x-2">
+                                <span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded">占地500亩</span>
+                                <span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded">10000+树位</span>
+                            </div>
+                            <button onclick="enterVR('tree')" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg transition flex items-center space-x-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                </svg>
+                                <span>进入VR</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vr-card bg-white rounded-2xl shadow-xl overflow-hidden scroll-animate">
+                    <div class="relative">
+                        <div id="flower-burial-vr" class="w-full h-80 bg-gradient-to-b from-pink-300 to-pink-600"></div>
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-medium text-pink-700">
+                            🌸 花葬园区
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">花语苑 · 花葬园区</h3>
+                        <p class="text-gray-600 mb-4">以花为伴，让生命绽放永恒的美丽。四季花开，馨香满园，诉说着无尽的思念与祝福。</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex space-x-2">
+                                <span class="text-xs bg-pink-100 text-pink-700 px-2 py-1 rounded">占地300亩</span>
+                                <span class="text-xs bg-pink-100 text-pink-700 px-2 py-1 rounded">四季花海</span>
+                            </div>
+                            <button onclick="enterVR('flower')" class="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded-lg transition flex items-center space-x-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                </svg>
+                                <span>进入VR</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="meeting" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12 scroll-animate">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">会议讨论记录</h2>
+                <p class="text-gray-600">殡葬改革者、民政部门与生态专家的深入对话</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-2xl shadow-lg p-8 mb-8 scroll-animate">
+                    <div class="flex items-center justify-between mb-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">生态葬法推广研讨会</h3>
+                            <p class="text-gray-500 text-sm">2024年1月15日 · 线下会议</p>
+                        </div>
+                        <span class="status-badge bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium">
+                            处理完成
+                        </span>
+                    </div>
+
+                    <div class="mb-6">
+                        <h4 class="font-semibold text-gray-700 mb-3">参会人员</h4>
+                        <div class="grid md:grid-cols-2 gap-3">
+                            <div class="flex items-center space-x-3 bg-blue-50 p-3 rounded-lg">
+                                <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">张</div>
+                                <div>
+                                    <p class="font-medium text-gray-800">张明</p>
+                                    <p class="text-xs text-gray-500">民政局殡葬管理处处长</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3 bg-green-50 p-3 rounded-lg">
+                                <div class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white font-bold">李</div>
+                                <div>
+                                    <p class="font-medium text-gray-800">李华</p>
+                                    <p class="text-xs text-gray-500">生态学教授</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3 bg-purple-50 p-3 rounded-lg">
+                                <div class="w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold">王</div>
+                                <div>
+                                    <p class="font-medium text-gray-800">王芳</p>
+                                    <p class="text-xs text-gray-500">公墓管理主任</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3 bg-orange-50 p-3 rounded-lg">
+                                <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold">陈</div>
+                                <div>
+                                    <p class="font-medium text-gray-800">陈伟</p>
+                                    <p class="text-xs text-gray-500">殡葬改革志愿者</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4">
+                        <button onclick="uploadAudio()" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-xl transition flex items-center justify-center space-x-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/>
+                            </svg>
+                            <span>上传会议音频</span>
+                        </button>
+                        <button onclick="processMeeting()" class="flex-1 bg-green-600 hover:bg-green-700 text-white py-3 rounded-xl transition flex items-center justify-center space-x-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                            </svg>
+                            <span>AI智能处理</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden scroll-animate">
+                    <div class="bg-gray-800 text-white px-6 py-4">
+                        <h4 class="font-semibold">实时转写预览</h4>
+                    </div>
+                    <div id="transcript-container" class="p-6 max-h-96 overflow-y-auto">
+                        <div class="space-y-4">
+                            <div class="flex space-x-3">
+                                <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0">张</div>
+                                <div class="bg-blue-50 p-3 rounded-lg flex-1">
+                                    <p class="text-xs text-blue-600 font-medium mb-1">张明 · 民政局 · 00:00:15</p>
+                                    <p class="text-gray-700">今天我们召开这次生态葬法推广研讨会，主要是想听听各位专家的意见，探讨如何在我市更好地推广树葬、花葬等生态安葬方式。</p>
+                                </div>
+                            </div>
+                            <div class="flex space-x-3">
+                                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0">李</div>
+                                <div class="bg-green-50 p-3 rounded-lg flex-1">
+                                    <p class="text-xs text-green-600 font-medium mb-1">李华 · 生态专家 · 00:00:45</p>
+                                    <p class="text-gray-700">从生态学角度来看，树葬和花葬是非常环保的方式。传统的土葬占用大量土地资源，火葬则产生碳排放。生态葬法能够真正实现"落红不是无情物，化作春泥更护花"。</p>
+                                </div>
+                            </div>
+                            <div class="flex space-x-3">
+                                <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0">王</div>
+                                <div class="bg-purple-50 p-3 rounded-lg flex-1">
+                                    <p class="text-xs text-purple-600 font-medium mb-1">王芳 · 公墓管理 · 00:01:20</p>
+                                    <p class="text-gray-700">我们公墓目前已经规划了500亩的生态葬园区，但实际选择生态葬的家庭还不到10%。主要还是传统观念的问题，很多人觉得"入土为安"必须要有墓碑。</p>
+                                </div>
+                            </div>
+                            <div class="flex space-x-3">
+                                <div class="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0">陈</div>
+                                <div class="bg-orange-50 p-3 rounded-lg flex-1">
+                                    <p class="text-xs text-orange-600 font-medium mb-1">陈伟 · 志愿者 · 00:01:55</p>
+                                    <p class="text-gray-700">我觉得需要加强人文关怀方面的建设。很多家属担心选择生态葬后没有地方祭拜。我们可以在园区设立纪念墙、追思堂，让家属有寄托哀思的地方。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="minutes" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12 scroll-animate">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">AI 生成会议纪要</h2>
+                <p class="text-gray-600">智能提取核心观点，自动生成宣传倡议和园区设计建议</p>
+            </div>
+
+            <div class="max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-6 scroll-animate">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-12 h-12 bg-green-500 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-green-800">宣传倡议</h3>
+                        </div>
+                        <p class="text-green-700 leading-relaxed">
+                            为推动殡葬改革，倡导绿色文明殡葬新风尚，我们倡议：树立"生命回归自然"的新理念，
+                            选择树葬、花葬等生态安葬方式，让生命以另一种形式在大自然中延续。这不仅是对土地资源的珍视，
+                            更是对生命最本真的尊重。让我们携手共建人与自然和谐共生的美好家园，让每一个生命都能如夏花般绚烂，
+                            如秋叶般静美地回归大地母亲的怀抱。
+                        </p>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-6 scroll-animate">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-12 h-12 bg-blue-500 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-blue-800">园区设计建议</h3>
+                        </div>
+                        <p class="text-blue-700 leading-relaxed">
+                            生态园区设计应遵循"以人为本、道法自然"的原则。树葬区选择长寿树种如松柏、银杏，
+                            每棵树下设置可降解骨灰罐；花葬区打造四季花海，种植玫瑰、菊花、百合等富有象征意义的花卉。
+                            配套建设追思堂、纪念墙、冥想亭等人文设施，为家属提供温馨的祭拜空间。
+                        </p>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-emerald-50 to-emerald-100 rounded-2xl p-6 scroll-animate">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-12 h-12 bg-emerald-500 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-emerald-800">环保诉求</h3>
+                        </div>
+                        <p class="text-emerald-700 leading-relaxed">
+                            建议政府出台生态葬法补贴政策，对选择生态安葬的家庭给予经济奖励；
+                            加强生态葬法的宣传教育，从娃娃抓起，将生命教育纳入中小学课程；
+                            建立生态葬法效果评估机制，定期监测园区的生态环境效益，
+                            确保生态葬法真正实现环境保护的目标。
+                        </p>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-pink-50 to-pink-100 rounded-2xl p-6 scroll-animate">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-12 h-12 bg-pink-500 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-pink-800">人文关怀</h3>
+                        </div>
+                        <p class="text-pink-700 leading-relaxed">
+                            殡葬服务不仅是对逝者的尊重，更是对生者的慰藉。建议在生态园区设立专业的心理咨询师团队，
+                            为失亲家庭提供哀伤辅导；举办集体公祭、生命纪念等活动，
+                            创造一个包容、温暖的告别环境，让每一位逝者都有尊严地离去，
+                            让每一位家属都能感受到社会的关怀与温暖。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-2xl p-6 mb-8 scroll-animate">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center space-x-2">
+                        <svg class="w-6 h-6 text-yellow-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                        </svg>
+                        <span>核心要点</span>
+                    </h3>
+                    <div class="grid md:grid-cols-2 gap-3">
+                        <div class="flex items-start space-x-3 bg-white p-4 rounded-xl">
+                            <span class="bg-green-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm flex-shrink-0">1</span>
+                            <p class="text-gray-700">生态葬法是殡葬改革的必然趋势，符合绿色发展理念</p>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white p-4 rounded-xl">
+                            <span class="bg-green-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm flex-shrink-0">2</span>
+                            <p class="text-gray-700">传统观念是推广生态葬法的主要障碍，需加强宣传引导</p>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white p-4 rounded-xl">
+                            <span class="bg-green-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm flex-shrink-0">3</span>
+                            <p class="text-gray-700">园区设计需兼顾生态环保与人文关怀，打造有温度的纪念空间</p>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white p-4 rounded-xl">
+                            <span class="bg-green-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm flex-shrink-0">4</span>
+                            <p class="text-gray-700">建议出台生态葬法补贴政策，降低群众选择门槛</p>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white p-4 rounded-xl">
+                            <span class="bg-green-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm flex-shrink-0">5</span>
+                            <p class="text-gray-700">加强生命教育，从小树立正确的生死观和殡葬观念</p>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white p-4 rounded-xl">
+                            <span class="bg-green-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm flex-shrink-0">6</span>
+                            <p class="text-gray-700">建立专业的哀伤辅导团队，提供全方位的人文关怀服务</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-green-600 to-green-700 rounded-2xl p-8 text-white scroll-animate">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">发送会议纪要</h3>
+                            <p class="text-green-100">将完整的Markdown格式会议纪要发送给民政局和公墓管理部门</p>
+                        </div>
+                        <button onclick="sendMinutesEmail()" class="bg-white text-green-600 hover:bg-green-50 px-8 py-3 rounded-xl font-semibold transition flex items-center space-x-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <span>发送邮件</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 bg-gray-800 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">联系我们</h2>
+                <p class="text-gray-400">共同推进生态葬法改革，共建绿色文明殡葬新风尚</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">电子邮箱</h3>
+                    <p class="text-gray-400">eco-burial@example.gov.cn</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">联系电话</h3>
+                    <p class="text-gray-400">010-12345678</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-2">办公地址</h3>
+                    <p class="text-gray-400">北京市朝阳区生态殡葬研究中心</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>© 2024 绿色告别 · 生态葬法推广研讨会组委会 | 让生命回归自然</p>
+        </div>
+    </footer>
+
+    <div id="vr-modal" class="fixed inset-0 bg-black/90 z-50 hidden">
+        <div class="w-full h-full flex flex-col">
+            <div class="flex items-center justify-between p-4 text-white">
+                <h3 id="vr-title" class="text-xl font-bold">VR园区体验</h3>
+                <button onclick="closeVR()" class="hover:bg-white/20 p-2 rounded-lg transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div id="vr-canvas-container" class="flex-1"></div>
+            <div class="p-4 text-center text-white text-sm">
+                <p>使用鼠标拖拽旋转视角 | 滚轮缩放 | 方向键移动</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-animate').forEach(el => {
+            observer.observe(el);
+        });
+
+        let scene, camera, renderer, animationId;
+
+        function initTreeBurialVR() {
+            const container = document.getElementById('vr-canvas-container');
+            container.innerHTML = '';
+
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(0x87CEEB);
+            scene.fog = new THREE.Fog(0x87CEEB, 50, 200);
+
+            camera = new THREE.PerspectiveCamera(60, container.clientWidth / container.clientHeight, 0.1, 1000);
+            camera.position.set(0, 5, 20);
+
+            renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            renderer.shadowMap.enabled = true;
+            renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+            container.appendChild(renderer.domElement);
+
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+            scene.add(ambientLight);
+
+            const directionalLight = new THREE.DirectionalLight(0xffffff, 0.8);
+            directionalLight.position.set(50, 100, 50);
+            directionalLight.castShadow = true;
+            directionalLight.shadow.mapSize.width = 2048;
+            directionalLight.shadow.mapSize.height = 2048;
+            scene.add(directionalLight);
+
+            const groundGeometry = new THREE.PlaneGeometry(200, 200);
+            const groundMaterial = new THREE.MeshLambertMaterial({ color: 0x3d8b3d });
+            const ground = new THREE.Mesh(groundGeometry, groundMaterial);
+            ground.rotation.x = -Math.PI / 2;
+            ground.receiveShadow = true;
+            scene.add(ground);
+
+            const pathGeometry = new THREE.PlaneGeometry(3, 100);
+            const pathMaterial = new THREE.MeshLambertMaterial({ color: 0x8B7355 });
+            const path = new THREE.Mesh(pathGeometry, pathMaterial);
+            path.rotation.x = -Math.PI / 2;
+            path.position.y = 0.01;
+            scene.add(path);
+
+            for (let i = 0; i < 50; i++) {
+                const tree = createTree();
+                const angle = Math.random() * Math.PI * 2;
+                const distance = 15 + Math.random() * 70;
+                tree.position.x = Math.cos(angle) * distance;
+                tree.position.z = Math.sin(angle) * distance;
+                tree.scale.setScalar(0.8 + Math.random() * 0.6);
+                scene.add(tree);
+            }
+
+            for (let i = 0; i < 100; i++) {
+                const flower = createSmallPlant();
+                const angle = Math.random() * Math.PI * 2;
+                const distance = 10 + Math.random() * 80;
+                flower.position.x = Math.cos(angle) * distance;
+                flower.position.z = Math.sin(angle) * distance;
+                scene.add(flower);
+            }
+
+            const memorialStone = createMemorialStone();
+            memorialStone.position.set(0, 0, -5);
+            scene.add(memorialStone);
+
+            animate();
+            setupControls();
+        }
+
+        function initFlowerBurialVR() {
+            const container = document.getElementById('vr-canvas-container');
+            container.innerHTML = '';
+
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(0xFFB6C1);
+            scene.fog = new THREE.Fog(0xFFB6C1, 50, 200);
+
+            camera = new THREE.PerspectiveCamera(60, container.clientWidth / container.clientHeight, 0.1, 1000);
+            camera.position.set(0, 5, 20);
+
+            renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            renderer.shadowMap.enabled = true;
+            container.appendChild(renderer.domElement);
+
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);
+            scene.add(ambientLight);
+
+            const directionalLight = new THREE.DirectionalLight(0xffffff, 0.6);
+            directionalLight.position.set(50, 100, 50);
+            directionalLight.castShadow = true;
+            scene.add(directionalLight);
+
+            const groundGeometry = new THREE.PlaneGeometry(200, 200);
+            const groundMaterial = new THREE.MeshLambertMaterial({ color: 0x90EE90 });
+            const ground = new THREE.Mesh(groundGeometry, groundMaterial);
+            ground.rotation.x = -Math.PI / 2;
+            ground.receiveShadow = true;
+            scene.add(ground);
+
+            const colors = [0xFF69B4, 0xFF1493, 0xFFB6C1, 0xFF6347, 0xFFD700, 0x9370DB];
+            for (let i = 0; i < 300; i++) {
+                const flower = createFlower(colors[Math.floor(Math.random() * colors.length)]);
+                const angle = Math.random() * Math.PI * 2;
+                const distance = 5 + Math.random() * 80;
+                flower.position.x = Math.cos(angle) * distance;
+                flower.position.z = Math.sin(angle) * distance;
+                scene.add(flower);
+            }
+
+            for (let i = 0; i < 5; i++) {
+                const arch = createFlowerArch();
+                arch.position.z = -10 - i * 15;
+                scene.add(arch);
+            }
+
+            const fountain = createFountain();
+            fountain.position.set(0, 0, -15);
+            scene.add(fountain);
+
+            animate();
+            setupControls();
+        }
+
+        function createTree() {
+            const tree = new THREE.Group();
+
+            const trunkGeometry = new THREE.CylinderGeometry(0.3, 0.5, 4, 8);
+            const trunkMaterial = new THREE.MeshLambertMaterial({ color: 0x8B4513 });
+            const trunk = new THREE.Mesh(trunkGeometry, trunkMaterial);
+            trunk.position.y = 2;
+            trunk.castShadow = true;
+            tree.add(trunk);
+
+            const leavesGeometry = new THREE.ConeGeometry(2.5, 4, 8);
+            const leavesMaterial = new THREE.MeshLambertMaterial({ color: 0x228B22 });
+            const leaves = new THREE.Mesh(leavesGeometry, leavesMaterial);
+            leaves.position.y = 5;
+            leaves.castShadow = true;
+            tree.add(leaves);
+
+            const leaves2Geometry = new THREE.ConeGeometry(2, 3, 8);
+            const leaves2 = new THREE.Mesh(leaves2Geometry, leavesMaterial);
+            leaves2.position.y = 7;
+            leaves2.castShadow = true;
+            tree.add(leaves2);
+
+            const markerGeometry = new THREE.BoxGeometry(0.8, 1.2, 0.2);
+            const markerMaterial = new THREE.MeshLambertMaterial({ color: 0x696969 });
+            const marker = new THREE.Mesh(markerGeometry, markerMaterial);
+            marker.position.set(0, 0.6, 1.5);
+            tree.add(marker);
+
+            return tree;
+        }
+
+        function createSmallPlant() {
+            const plant = new THREE.Group();
+
+            const stemGeometry = new THREE.CylinderGeometry(0.02, 0.02, 0.4, 6);
+            const stemMaterial = new THREE.MeshLambertMaterial({ color: 0x228B22 });
+            const stem = new THREE.Mesh(stemGeometry, stemMaterial);
+            stem.position.y = 0.2;
+            plant.add(stem);
+
+            const leafGeometry = new THREE.SphereGeometry(0.15, 6, 6);
+            const leafMaterial = new THREE.MeshLambertMaterial({ color: 0x32CD32 });
+            const leaf = new THREE.Mesh(leafGeometry, leafMaterial);
+            leaf.position.y = 0.4;
+            plant.add(leaf);
+
+            return plant;
+        }
+
+        function createFlower(color) {
+            const flower = new THREE.Group();
+
+            const stemGeometry = new THREE.CylinderGeometry(0.02, 0.02, 0.5, 6);
+            const stemMaterial = new THREE.MeshLambertMaterial({ color: 0x228B22 });
+            const stem = new THREE.Mesh(stemGeometry, stemMaterial);
+            stem.position.y = 0.25;
+            flower.add(stem);
+
+            const petalGeometry = new THREE.SphereGeometry(0.12, 8, 8);
+            const petalMaterial = new THREE.MeshLambertMaterial({ color: color });
+
+            for (let i = 0; i < 5; i++) {
+                const petal = new THREE.Mesh(petalGeometry, petalMaterial);
+                const angle = (i / 5) * Math.PI * 2;
+                petal.position.x = Math.cos(angle) * 0.1;
+                petal.position.z = Math.sin(angle) * 0.1;
+                petal.position.y = 0.55;
+                flower.add(petal);
+            }
+
+            const centerGeometry = new THREE.SphereGeometry(0.08, 8, 8);
+            const centerMaterial = new THREE.MeshLambertMaterial({ color: 0xFFD700 });
+            const center = new THREE.Mesh(centerGeometry, centerMaterial);
+            center.position.y = 0.55;
+            flower.add(center);
+
+            return flower;
+        }
+
+        function createMemorialStone() {
+            const stone = new THREE.Group();
+
+            const baseGeometry = new THREE.BoxGeometry(4, 0.5, 2);
+            const baseMaterial = new THREE.MeshLambertMaterial({ color: 0x696969 });
+            const base = new THREE.Mesh(baseGeometry, baseMaterial);
+            base.position.y = 0.25;
+            stone.add(base);
+
+            const pillarGeometry = new THREE.BoxGeometry(0.5, 3, 0.5);
+            const pillarMaterial = new THREE.MeshLambertMaterial({ color: 0x808080 });
+
+            for (let i = 0; i < 4; i++) {
+                const pillar = new THREE.Mesh(pillarGeometry, pillarMaterial);
+                pillar.position.set(-1.5 + i, 2, 0);
+                stone.add(pillar);
+            }
+
+            const topGeometry = new THREE.BoxGeometry(4, 0.3, 2);
+            const top = new THREE.Mesh(topGeometry, pillarMaterial);
+            top.position.y = 3.65;
+            stone.add(top);
+
+            return stone;
+        }
+
+        function createFlowerArch() {
+            const arch = new THREE.Group();
+
+            const curve = new THREE.EllipseCurve(
+                0, 0,
+                5, 4,
+                0, Math.PI,
+                false,
+                0
+            );
+
+            const points = curve.getPoints(30);
+            const archGeometry = new THREE.TubeGeometry(
+                new THREE.CatmullRomCurve3(points.map(p => new THREE.Vector3(p.x, p.y, 0))),
+                30, 0.3, 8, false
+            );
+            const archMaterial = new THREE.MeshLambertMaterial({ color: 0x228B22 });
+            const archMesh = new THREE.Mesh(archGeometry, archMaterial);
+            arch.add(archMesh);
+
+            const colors = [0xFF69B4, 0xFF1493, 0xFFB6C1, 0xFFD700];
+            for (let i = 0; i < 30; i++) {
+                const flower = createFlower(colors[Math.floor(Math.random() * colors.length)]);
+                const t = i / 30;
+                const angle = t * Math.PI;
+                flower.position.x = Math.cos(angle) * 5;
+                flower.position.y = Math.sin(angle) * 4;
+                flower.scale.setScalar(0.8);
+                arch.add(flower);
+            }
+
+            return arch;
+        }
+
+        function createFountain() {
+            const fountain = new THREE.Group();
+
+            const baseGeometry = new THREE.CylinderGeometry(4, 5, 1, 32);
+            const baseMaterial = new THREE.MeshLambertMaterial({ color: 0x808080 });
+            const base = new THREE.Mesh(baseGeometry, baseMaterial);
+            base.position.y = 0.5;
+            fountain.add(base);
+
+            const waterGeometry = new THREE.CylinderGeometry(3.5, 3.5, 0.3, 32);
+            const waterMaterial = new THREE.MeshLambertMaterial({ color: 0x87CEEB, transparent: true, opacity: 0.7 });
+            const water = new THREE.Mesh(waterGeometry, waterMaterial);
+            water.position.y = 1.15;
+            fountain.add(water);
+
+            const pillarGeometry = new THREE.CylinderGeometry(0.5, 0.8, 3, 16);
+            const pillar = new THREE.Mesh(pillarGeometry, baseMaterial);
+            pillar.position.y = 2.5;
+            fountain.add(pillar);
+
+            return fountain;
+        }
+
+        function animate() {
+            animationId = requestAnimationFrame(animate);
+
+            const time = Date.now() * 0.001;
+            scene.traverse((object) => {
+                if (object.userData && object.userData.isFlower) {
+                    object.rotation.y = time * 0.5;
+                }
+            });
+
+            renderer.render(scene, camera);
+        }
+
+        function setupControls() {
+            let isDragging = false;
+            let previousMousePosition = { x: 0, y: 0 };
+            let cameraAngle = 0;
+            let cameraHeight = 5;
+
+            const container = document.getElementById('vr-canvas-container');
+
+            container.addEventListener('mousedown', (e) => {
+                isDragging = true;
+                previousMousePosition = { x: e.clientX, y: e.clientY };
+            });
+
+            container.addEventListener('mousemove', (e) => {
+                if (isDragging) {
+                    const deltaX = e.clientX - previousMousePosition.x;
+                    const deltaY = e.clientY - previousMousePosition.y;
+
+                    cameraAngle += deltaX * 0.01;
+                    cameraHeight = Math.max(2, Math.min(15, cameraHeight - deltaY * 0.05));
+
+                    const radius = 20;
+                    camera.position.x = Math.sin(cameraAngle) * radius;
+                    camera.position.z = Math.cos(cameraAngle) * radius;
+                    camera.position.y = cameraHeight;
+                    camera.lookAt(0, 2, 0);
+
+                    previousMousePosition = { x: e.clientX, y: e.clientY };
+                }
+            });
+
+            container.addEventListener('mouseup', () => {
+                isDragging = false;
+            });
+
+            container.addEventListener('wheel', (e) => {
+                const fov = camera.fov + e.deltaY * 0.05;
+                camera.fov = Math.max(30, Math.min(90, fov));
+                camera.updateProjectionMatrix();
+            });
+
+            document.addEventListener('keydown', (e) => {
+                const speed = 1;
+                switch (e.key) {
+                    case 'ArrowUp':
+                        camera.position.z -= speed;
+                        break;
+                    case 'ArrowDown':
+                        camera.position.z += speed;
+                        break;
+                    case 'ArrowLeft':
+                        camera.position.x -= speed;
+                        break;
+                    case 'ArrowRight':
+                        camera.position.x += speed;
+                        break;
+                }
+            });
+        }
+
+        function enterVR(type) {
+            const modal = document.getElementById('vr-modal');
+            const title = document.getElementById('vr-title');
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+
+            if (type === 'tree') {
+                title.textContent = '🌳 长青林 · 树葬园区 VR体验';
+                setTimeout(initTreeBurialVR, 100);
+            } else {
+                title.textContent = '🌸 花语苑 · 花葬园区 VR体验';
+                setTimeout(initFlowerBurialVR, 100);
+            }
+        }
+
+        function closeVR() {
+            const modal = document.getElementById('vr-modal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+
+            if (animationId) {
+                cancelAnimationFrame(animationId);
+            }
+            if (renderer) {
+                renderer.dispose();
+            }
+        }
+
+        function uploadAudio() {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'audio/*';
+            input.onchange = (e) => {
+                const file = e.target.files[0];
+                if (file) {
+                    alert(`已选择音频文件: ${file.name}\n\n后端API将处理: /api/upload-audio`);
+                }
+            };
+            input.click();
+        }
+
+        function processMeeting() {
+            alert('AI智能处理已启动...\n\n处理流程:\n1. Whisper 音频转写\n2. Pyannote 说话人分离\n3. 合并转写结果\n4. OpenAI 生成摘要\n5. 生成Markdown会议纪要\n\n请查看控制台获取详细信息');
+            console.log('调用后端API: /api/process-full-pipeline');
+        }
+
+        function sendMinutesEmail() {
+            const emails = prompt('请输入收件人邮箱（多个邮箱用逗号分隔）:', 'civil-affairs@example.gov.cn, cemetery@example.com');
+            if (emails) {
+                alert(`会议纪要将发送至:\n${emails}\n\n后端API: /api/send-email`);
+                console.log('发送邮件给:', emails);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initPreviewCanvas('tree-burial-vr', 'tree');
+            initPreviewCanvas('flower-burial-vr', 'flower');
+        });
+
+        function initPreviewCanvas(containerId, type) {
+            const container = document.getElementById(containerId);
+
+            const scene = new THREE.Scene();
+            if (type === 'tree') {
+                scene.background = new THREE.Color(0x87CEEB);
+            } else {
+                scene.background = new THREE.Color(0xFFB6C1);
+            }
+
+            const camera = new THREE.PerspectiveCamera(60, container.clientWidth / container.clientHeight, 0.1, 1000);
+            camera.position.set(0, 8, 25);
+
+            const renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            container.appendChild(renderer.domElement);
+
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+            scene.add(ambientLight);
+
+            const directionalLight = new THREE.DirectionalLight(0xffffff, 0.8);
+            directionalLight.position.set(10, 20, 10);
+            scene.add(directionalLight);
+
+            const groundGeometry = new THREE.PlaneGeometry(100, 100);
+            const groundMaterial = new THREE.MeshLambertMaterial({
+                color: type === 'tree' ? 0x3d8b3d : 0x90EE90
+            });
+            const ground = new THREE.Mesh(groundGeometry, groundMaterial);
+            ground.rotation.x = -Math.PI / 2;
+            scene.add(ground);
+
+            if (type === 'tree') {
+                for (let i = 0; i < 15; i++) {
+                    const tree = createTree();
+                    const angle = Math.random() * Math.PI * 2;
+                    const distance = 5 + Math.random() * 30;
+                    tree.position.x = Math.cos(angle) * distance;
+                    tree.position.z = Math.sin(angle) * distance;
+                    tree.scale.setScalar(0.6 + Math.random() * 0.4);
+                    scene.add(tree);
+                }
+            } else {
+                const colors = [0xFF69B4, 0xFF1493, 0xFFB6C1, 0xFF6347, 0xFFD700];
+                for (let i = 0; i < 100; i++) {
+                    const flower = createFlower(colors[Math.floor(Math.random() * colors.length)]);
+                    const angle = Math.random() * Math.PI * 2;
+                    const distance = 2 + Math.random() * 35;
+                    flower.position.x = Math.cos(angle) * distance;
+                    flower.position.z = Math.sin(angle) * distance;
+                    scene.add(flower);
+                }
+            }
+
+            function animatePreview() {
+                requestAnimationFrame(animatePreview);
+                camera.position.x = Math.sin(Date.now() * 0.0003) * 25;
+                camera.position.z = Math.cos(Date.now() * 0.0003) * 25;
+                camera.lookAt(0, 2, 0);
+                renderer.render(scene, camera);
+            }
+            animatePreview();
+        }
+    </script>
+</body>
+</html>
